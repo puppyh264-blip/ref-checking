@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 38 40% 93%;
+    --foreground: 20 50% 12%;
+    --card: 38 30% 96%;
+    --card-foreground: 20 50% 12%;
+    --popover: 38 30% 96%;
+    --popover-foreground: 20 50% 12%;
+    --primary: 140 45% 22%;
+    --primary-foreground: 40 40% 95%;
+    --secondary: 35 30% 87%;
+    --secondary-foreground: 20 45% 18%;
+    --muted: 35 20% 90%;
+    --muted-foreground: 20 15% 42%;
+    --accent: 38 75% 35%;
+    --accent-foreground: 40 40% 96%;
+    --destructive: 0 55% 42%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 35 25% 78%;
+    --input: 35 25% 82%;
+    --ring: 140 45% 22%;
+    --chart-1: 140 45% 30%;
+    --chart-2: 38 75% 40%;
+    --chart-3: 20 50% 30%;
+    --chart-4: 0 55% 42%;
+    --chart-5: 35 30% 55%;
+    --radius: 0.25rem;
+    --sidebar-background: 38 30% 95%;
+    --sidebar-foreground: 20 50% 12%;
+    --sidebar-primary: 140 45% 22%;
+    --sidebar-primary-foreground: 40 40% 95%;
+    --sidebar-accent: 35 30% 87%;
+    --sidebar-accent-foreground: 20 45% 18%;
+    --sidebar-border: 35 25% 78%;
+    --sidebar-ring: 140 45% 22%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Retro highlight for errors */
+.error-highlight {
+  background-color: hsl(0 55% 42% / 0.15);
+  border-bottom: 2px solid hsl(0, 55%, 42%);
+  padding: 0 2px;
+}
+
+.warning-highlight {
+  background-color: hsl(38 75% 35% / 0.15);
+  border-bottom: 2px solid hsl(38, 75%, 35%);
+  padding: 0 2px;
+}
+
+.completed-highlight {
+  background-color: hsl(140 45% 22% / 0.12);
+  border-bottom: 2px dashed hsl(140, 45%, 22%);
+  padding: 0 2px;
+}
+
+/* Retro scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(35, 20%, 90%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(35, 25%, 70%);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(35, 25%, 60%);
+}
